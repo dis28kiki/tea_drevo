@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — Чайное древо</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="catalog-page">
+
+  <!-- 1. Верхняя панель -->
+  <header class="top-bar">
+      <div class="user-block">
+           <img src="foto/prof.jpg" alt="Пользователь" class="bar-icon"> </div>
+
+
+    <div class="site-title">
+      <a href="main.html">Чайное древо</a>
+    </div>
+
+    <div class="cart-block">
+      <a href="#cart" class="btn-cart">
+        <span>Корзина</span>
+        <img src="foto/korz.png" alt="Корзина" class="bar-icon">
+      </a>
+    </div>
+  </header>
+
+  <section class="search-nav-bar">
+    <form class="search-form" action="#" method="get">
+      <input type="text" placeholder="Поиск чая или посуды..." class="search-input">
+      <button type="submit" class="search-submit" aria-label="Искать">→</button>
+    </form>
+  </section>
+
+  <section class="catalog-intro">
+    <p>Коллекция китайского чая, авторской керамики и аксессуаров для чайного действа.</p>
+  </section>
+
+  <main class="catalog-layout">
+
+    <aside class="catalog-sidebar">
+      <h3 class="sidebar-title">Фильтры / Категории</h3>
+      <ul class="filter-list">
+        <li><a href="#all" class="active">Все товары</a></li>
+        <li><a href="#puer">Пуэр (Шу / Шэн)</a></li>
+        <li><a href="#oolong">Улуны</a></li>
+        <li><a href="#green">Зеленый чай</a></li>
+        <li><a href="#white">Белый чай</a></li>
+        <li><a href="#red">Красный чай</a></li>
+        <li><a href="#oolong2">Гуандунский улун</a></li>
+        <li><a href="#green3">Габа</a></li>
+        <li><a href="#white4">Ку Гуа</a></li>
+        <li><a href="#red5">Тайваньский Улун</a></li>
+        <li><a href="#teapots">Чайники из глины</a></li>
+        <li><a href="#gaiwan">Гайвани и пиалы</a></li>
+      </ul>
+    </aside>
+
+    <section class="products-area">
+      <div class="products-grid">
+
+        <article class="product-item">
+          <div class="product-circle">
+            <img src="katalog/tea1.png" alt="Товар 1" class="product-img">
+            <span class="product-name">Ми лань сянь дань цун</span>
+            <div class="product-bar">
+              <span class="product-price">650 ₽</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-item">
+          <div class="product-circle">
+            <img src="katalog/tea2.png" alt="Товар 2" class="product-img">
+            <span class="product-name">Да Хун Пао</span>
+            <div class="product-bar">
+              <span class="product-price">890 ₽</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-item">
+          <div class="product-circle">
+            <img src="katalog/tea3.png" alt="Товар 3" class="product-img">
+            <span class="product-name">Шуй Сянь</span>
+            <div class="product-bar">
+              <span class="product-price">540 ₽</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-item">
+          <div class="product-circle">
+            <img src="katalog/tea4.png" alt="Товар 4" class="product-img">
+            <span class="product-name">Гайвань Цзиндэчжэнь</span>
+            <div class="product-bar">
+              <span class="product-price">1 400 ₽</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-item">
+          <div class="product-circle">
+            <img src="katalog/tea5.png" alt="Товар 5" class="product-img">
+            <span class="product-name">Пуэрный блин</span>
+            <div class="product-bar">
+              <span class="product-price">4 200 ₽</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-item">
+          <div class="product-circle">
+            <img src="katalog/tea6.png" alt="Товар 6" class="product-img">
+            <span class="product-name">Те гуань инь</span>
+            <div class="product-bar">
+              <span class="product-price">450 ₽</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+
+    </section>
+
+  </main>
+
+  <!-- 5. Подвал: Карта и контакты -->
+  <footer class="footer-contacts">
+    <div class="map-placeholder">
+        <img src="foto/karta.jpg" alt="Схема проезда" class="map-img">    </div>
+    </div>
+    <div class="contacts-info">
+      <h3>Контакты</h3>
+      <p class="contact-line"><strong>Адрес:</strong> ул. Примерная, 10</p>
+      <p class="contact-line"><strong>Номер:</strong> +7 (999) 000-00-00</p>
+      <p class="contact-line"><strong>Время работы:</strong> 10:00 — 22:00</p>
+    </div>
+  </footer>
+
+  <!-- Фиксированное меню внизу экрана -->
+  <nav class="main-nav bottom-nav">
+    <ul class="nav-list">
+      <li><a href="main.html">Главная</a></li>
+      <li><a href="tea_clab.html">Чайный клуб</a></li>
+      <li><a href="katalog.html" class="active">Каталог</a></li>
+      <li><a href="about_as.html">О нас</a></li>
+    </ul>
+  </nav>
+
+</body>
+</html>

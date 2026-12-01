@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Блог — Чайное древо</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Верхняя панель -->
+  <header class="top-bar">
+  <div class="user-block">
+       <img src="foto/prof.jpg" alt="Пользователь" class="bar-icon"> </div>
+
+
+    <div class="site-title">
+      <a href="main.html">Чайное древо</a>
+    </div>
+
+    <div class="cart-block">
+      <a href="#cart" class="btn-cart">
+        <span>Корзина</span>
+        <img src="foto/korz.png" alt="Корзина" class="bar-icon">
+      </a>
+    </div>
+  </header>
+
+  <!-- 2. Основное содержимое страницы -->
+  <main class="content-container">
+
+    <!-- Шапка блога и рубрики -->
+    <section class="blog-header">
+      <h1 class="section-title">Чайные заметки</h1>
+      <p class="blog-subtitle">Истории о редких сортах, секреты заваривания и философия неспешного чаепития.</p>
+
+    </section>
+
+    <!-- Главная (выделенная) статья -->
+    <article class="featured-post">
+      <div class="featured-img-wrap">
+        <img src="foto/forblog4.jpg" alt="Искусство пролива" class="featured-img">
+      </div>
+      <div class="featured-content">
+        <div class="post-meta">
+          <span class="post-category">Заваривание</span>
+          <span class="post-date">12 ноября 2026</span>
+        </div>
+        <h2 class="featured-title">Пин Ча: как почувствовать характер чая через проливы</h2>
+        <p class="featured-excerpt">
+          Почему китайский чай не настаивают в большом чайнике десятилетиями, как температура воды меняет вкус улуна и с чего начать знакомство с гайванью дома.
+        </p>
+        <a href="#post-1" class="btn-read">Читать полностью →</a>
+      </div>
+    </article>
+
+    <!-- Сетка остальных статей -->
+    <section class="blog-grid">
+
+      <!-- Карточка статьи 1 -->
+      <article class="blog-card">
+        <div class="blog-card-img-wrap">
+          <img src="foto/forblog2.jpg" alt="Пуэр" class="blog-card-img">
+        </div>
+        <div class="blog-card-body">
+          <div class="post-meta">
+            <span class="post-category">О сортах</span>
+            <span class="post-date">5 ноября 2026</span>
+          </div>
+          <h3 class="blog-card-title">Шу и Шэн Пуэр: в чём разница двух легенд Юньнани</h3>
+          <p class="blog-card-excerpt">
+            Разбираемся, как технология ускоренной ферментации подарила миру «чёрный» пуэр с нотами ореха и древесной коры.
+          </p>
+          <a href="#post-2" class="btn-read-small">Читать →</a>
+        </div>
+      </article>
+
+      <!-- Карточка статьи 2 -->
+      <article class="blog-card">
+        <div class="blog-card-img-wrap">
+          <img src="foto/forblog4.jpg" alt="Исинская глина" class="blog-card-img">
+        </div>
+        <div class="blog-card-body">
+          <div class="post-meta">
+            <span class="post-category">Традиции и посуда</span>
+            <span class="post-date">28 октября 2026</span>
+          </div>
+          <h3 class="blog-card-title">Как наработать исинский чайник и почему его не моют с мылом</h3>
+          <p class="blog-card-excerpt">
+            Пористая структура глины Цзы Ша впитывает эфирные масла. Рассказываем, как правильно ухаживать за первым чайником.
+          </p>
+          <a href="#post-3" class="btn-read-small">Читать →</a>
+        </div>
+      </article>
+
+      <!-- Карточка статьи 3 -->
+      <article class="blog-card">
+        <div class="blog-card-img-wrap">
+          <img src="foto/forblog5.jpg" alt="Вода для чая" class="blog-card-img">
+        </div>
+        <div class="blog-card-body">
+          <div class="post-meta">
+            <span class="post-category">Заваривание</span>
+            <span class="post-date">19 октября 2026</span>
+          </div>
+          <h3 class="blog-card-title">Вода — мать чая: какую воду выбрать для церемонии</h3>
+          <p class="blog-card-excerpt">
+            Даже самый дорогой Да Хун Пао можно испортить жёсткой водой. Смотрим на минерализацию и стадии кипения «шум ветра в соснах».
+          </p>
+          <a href="#post-4" class="btn-read-small">Читать →</a>
+        </div>
+      </article>
+
+      <!-- Карточка статьи 4 -->
+      <article class="blog-card">
+        <div class="blog-card-img-wrap">
+          <img src="foto/forblog1.jpg" alt="Белый чай" class="blog-card-img">
+        </div>
+        <div class="blog-card-body">
+          <div class="post-meta">
+            <span class="post-category">О сортах</span>
+            <span class="post-date">10 октября 2026</span>
+          </div>
+          <h3 class="blog-card-title">Выдержанный белый чай: от весенних почек до медового эликсира</h3>
+          <p class="blog-card-excerpt">
+            «Один год — чай, три года — лекарство, семь лет — сокровище». Как меняется Бай Му Дань со временем.
+          </p>
+          <a href="#post-5" class="btn-read-small">Читать →</a>
+        </div>
+      </article>
+
+    </section>
+
+  </main>
+
+  <!-- 3. Подвал: Карта и контакты -->
+  <footer class="footer-contacts">
+    <div class="map-placeholder">
+        <img src="foto/karta.jpg" alt="Схема проезда" class="map-img">    </div>
+    </div>
+    <div class="contacts-info">
+      <h3>Контакты</h3>
+      <p class="contact-line"><strong>Адрес:</strong> ул. Примерная, 10</p>
+      <p class="contact-line"><strong>Номер:</strong> +7 (999) 000-00-00</p>
+      <p class="contact-line"><strong>Время работы:</strong> 10:00 — 22:00</p>
+    </div>
+  </footer>
+
+  <!-- 4. Фиксированная навигация внизу -->
+  <nav class="main-nav bottom-nav">
+    <ul class="nav-list">
+      <li><a href="main.html">Главная</a></li>
+      <li><a href="tea_clab.html">Чайный клуб</a></li>
+      <li><a href="katalog.html">Каталог</a></li>
+      <li><a href="blog.html" class="active">Блог</a></li>
+      <li><a href="about_as.html">О нас</a></li>
+    </ul>
+  </nav>
+
+</body>
+</html>
